@@ -1,30 +1,164 @@
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Página Web</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-        }
-        h1 {
-            color: blue;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Sitio Web</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0077cc,#00aaff);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+nav{
+    background:#005fa3;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.servicios{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+button{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#218838;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
 </head>
+
 <body>
-    <h1>¡Hola Mundo!</h1>
-    <p>Esta es mi primera página web.</p>
 
+<header>
+    <h1>Bienvenido a Mi Sitio Web</h1>
+    <p>Página publicada con GitHub Pages</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>Hola 👋</h2>
+    <p>Gracias por visitar mi página web.</p>
+    <br>
     <button onclick="saludar()">Haz clic aquí</button>
+</section>
 
-    <script>
-        function saludar() {
-            alert("¡Bienvenido a mi página web!");
-        }
-    </script>
+<section id="servicios">
+    <h2>Servicios</h2>
+    <br>
+
+```
+<div class="servicios">
+
+    <div class="card">
+        <h3>Diseño Web</h3>
+        <p>Creación de sitios web modernos y responsivos.</p>
+    </div>
+
+    <div class="card">
+        <h3>Programación</h3>
+        <p>Desarrollo de aplicaciones y automatización de procesos.</p>
+    </div>
+
+    <div class="card">
+        <h3>Soporte Técnico</h3>
+        <p>Soluciones tecnológicas para instituciones y empresas.</p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Correo: contacto@misitio.com</p>
+    <p>Teléfono: +57 300 000 0000</p>
+</section>
+
+<footer>
+    <p>© 2026 Mi Sitio Web - Todos los derechos reservados.</p>
+</footer>
+
+<script>
+function saludar(){
+    alert("¡Gracias por visitar mi sitio web!");
+}
+</script>
+
 </body>
 </html>
